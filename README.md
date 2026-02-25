@@ -19,9 +19,14 @@ Proiectul a fost realizat în Cisco Packet Tracer și include configurații comp
 * Management: Acces securizat prin SSH v2 (Telnet dezactivat).
 * VLAN Nativ: Schimbarea VLAN-ului nativ (99) pentru prevenirea atacurilor de tip VLAN Hopping.
 
-## Cum se testează:
+## Teste:
 * Verificare DHCP: Fiecare PC trebuie să primească un IP automat din pool-ul corespunzător VLAN-ului său.
 * Test Izolare (ACL): Încercați un ping din VLAN-ul Guest către VLAN-ul Engineering. Rezultatul trebuie să fie Destination host unreachable.
 * Test SSH: De pe Laptopul de Management, rulați ssh -l admin_airbus 192.168.10.194.
 * Test Port Security: Conectați un dispozitiv nou la un port deja configurat; portul va trece automat în starea err-disabled.
+
+## Cum se utilizează:
+1. Descarcă fișierul `.pkt`.
+2. Deschide-l în **Cisco Packet Tracer **.
+3. Credențiale SSH: `Username: admin | Password: cisco`.
 
