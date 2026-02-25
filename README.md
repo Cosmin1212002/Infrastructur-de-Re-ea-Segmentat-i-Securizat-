@@ -16,5 +16,12 @@ Proiectul a fost realizat în Cisco Packet Tracer și include configurații comp
 * Layer 2 Security: Port Security cu Sticky MAC și limitarea numărului de adrese pe port pentru prevenirea atacurilor de tip MAC Spoofing.
 * Layer 3 Security: Extended Access Control Lists (ACL) pentru izolarea traficului dintre rețeaua Guest și cea de Engineering.
 * Servicii Rețea: DHCP Server configurat pe Router cu excluderea adreselor statice.
-* Management: Acces securizat prin SSH v2 (Telnet dezactivat), parole criptate și bannere de avertizare (MOTD).
+* Management: Acces securizat prin SSH v2 (Telnet dezactivat).
 * VLAN Nativ: Schimbarea VLAN-ului nativ (99) pentru prevenirea atacurilor de tip VLAN Hopping.
+
+## Cum se testează:
+* Verificare DHCP: Fiecare PC trebuie să primească un IP automat din pool-ul corespunzător VLAN-ului său.
+* Test Izolare (ACL): Încercați un ping din VLAN-ul Guest către VLAN-ul Engineering. Rezultatul trebuie să fie Destination host unreachable.
+* Test SSH: De pe Laptopul de Management, rulați ssh -l admin_airbus 192.168.10.194.
+* Test Port Security: Conectați un dispozitiv nou la un port deja configurat; portul va trece automat în starea err-disabled.
+
