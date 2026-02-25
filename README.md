@@ -5,7 +5,7 @@ Acest proiect simulează o infrastructură de rețea pentru un sediu regional. O
 Proiectul a fost realizat în Cisco Packet Tracer și include configurații complete pentru Routere și Switch-uri Cisco.
 
 ## Arhitectură Tehnică
-*Model: Router-on-a-Stick (802.1Q)
-*Segmentare: 4 VLAN-uri active (Engineering, Admin, Guest, Management)
-*Adresare: VLSM (192.168.10.0/24)
-*Echipamente: * Router Cisco 2911 * Switch Cisco 2960
+* Model: Router-on-a-Stick (802.1Q)
+* Segmentare: 4 VLAN-uri active (Engineering, Admin, Guest, Management)
+* Adresare: VLSM (192.168.10.0/24)
+* Echipamente: * Router Cisco 2911 * Switch Cisco 2960
