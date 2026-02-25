@@ -11,3 +11,10 @@ Proiectul a fost realizat în Cisco Packet Tracer și include configurații comp
 * Echipamente:
 ** Router Cisco 2911
 ** Switch Cisco 2960
+
+## Tehnologii și Protocoale Implementate
+* Layer 2 Security: Port Security cu Sticky MAC și limitarea numărului de adrese pe port pentru prevenirea atacurilor de tip MAC Spoofing.
+* Layer 3 Security: Extended Access Control Lists (ACL) pentru izolarea traficului dintre rețeaua Guest și cea de Engineering.
+* Servicii Rețea: DHCP Server configurat pe Router cu excluderea adreselor statice.
+* Management: Acces securizat prin SSH v2 (Telnet dezactivat), parole criptate și bannere de avertizare (MOTD).
+* VLAN Nativ: Schimbarea VLAN-ului nativ (99) pentru prevenirea atacurilor de tip VLAN Hopping.
